@@ -7,27 +7,27 @@ Participant from the 100-days-of-code Challenge!
 ! Git repo
 |-
 | Clifton Craig
-| https://github.com/cliff76/100-days-of-code/blob/master/log.md
+| [https://github.com/cliff76/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/cliff76/100-days-of-code
 |-
 | Scooter Pheonix (Angela Andrews)
-| https://github.com/techmom215/100-days-of-code/blob/master/log.md
+| [https://github.com/techmom215/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/techmom215/100-days-of-code
 |-
 | Nick Kramer
-| https://github.com/krames12/100-days-of-code/blob/master/log.md
+| [https://github.com/krames12/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/krames12/100-days-of-code
 |-
 | John Magee
-| https://github.com/jemagee/100-days-of-code/blob/master/log.md
+| [https://github.com/jemagee/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/jemagee/100-days-of-code
 |-
 | BviLLeKid12
-| https://github.com/BviLLeKid12/100-days-of-code/blob/master/log.md
+| [https://github.com/BviLLeKid12/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/BviLLeKid12/100-days-of-code
 |-
 | Kim Crayton
-| https://github.com/kmcrayton7/100-days-of-code/blob/master/log.md
+| [https://github.com/kmcrayton7/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/kmcrayton7/100-days-of-code
 |-
 | Russ Eby
