@@ -27,7 +27,7 @@ Participant from the 100-days-of-code Challenge!
 | https://github.com/BviLLeKid12/100-days-of-code
 |-
 | Kim Crayton
-| [https://github.com/kmcrayton7/100-days-of-code/blob/master/log.md See my Progress!]
+| [https://github.com/kmcrayton7/100-days-of-code/commits/master See my Progress!]
 | https://github.com/kmcrayton7/100-days-of-code
 |-
 | Russ Eby
