@@ -31,14 +31,18 @@ Participant from the 100-days-of-code Challenge!
 | https://github.com/kmcrayton7/100-days-of-code
 |-
 | Russ Eby
+| No known progress
 | https://github.com/RussEby
 |-
 | Chantelle Janeen
+| No known progress
 | https://github.com/ChantelleJaneen
 |-
 | Angelina Simms
+| No known progress
 | no github
 |-
 | Ari Robbins
+| No known progress
 | https://github.com/arirobbins
 |}
