@@ -30,6 +30,14 @@ Participant from the 100-days-of-code Challenge!
 | [https://github.com/kmcrayton7/100-days-of-code/commits/master See my Progress!]
 | https://github.com/kmcrayton7/100-days-of-code
 |-
+| Dorian C. Brown
+| [https://github.com/DorianCBrwn/Gamayun/commits/master See my Progress!]
+| https://github.com/DorianCBrwn/Gamayun
+|-
+| Keheira
+| [https://github.com/Keheira/100-days-of-code/blob/master/log.md See my Progress!]
+| https://github.com/Keheira/100-days-of-code
+|-
 | Russ Eby
 | No known progress
 | https://github.com/RussEby
