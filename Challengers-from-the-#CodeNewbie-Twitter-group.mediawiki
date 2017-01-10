@@ -10,6 +10,10 @@ Participant from the 100-days-of-code Challenge!
 | [https://github.com/cliff76/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/cliff76/100-days-of-code
 |-
+| Shanise Barona
+| [https://github.com/shanisebarona/100-days-of-code/blob/master/log.md See my Progress!]
+| https://github.com/shanisebarona/100-days-of-code
+|-
 | Scooter Phoenix (Angela Andrews)
 | [https://github.com/techmom215/100-days-of-code/blob/master/log.md See my Progress!]
 | https://github.com/techmom215/100-days-of-code
